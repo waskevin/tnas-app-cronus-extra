@@ -1,0 +1,8 @@
+services:
+  app:
+    image: techblog/cronus:2026.9.2
+    ports:
+      - "8080"
+    volumes:
+      - cronus-data:/data
+    restart: unless-stopped
